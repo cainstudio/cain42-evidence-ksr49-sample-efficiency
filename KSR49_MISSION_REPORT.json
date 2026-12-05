@@ -1,0 +1,272 @@
+{
+ "schema": "cain42.ksr49.mission_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-05T03:50:09Z",
+ "question": "Can an open-ended program synthesizer produce a routing program that beats the best fixed program at equal synthesis budget, and does the gain survive a shuffled-response falsifier?",
+ "headline": "YES. Synthesized program 0.6256 vs best fixed 0.5212: +0.1045 (CI 0.0800..0.1289, MDE 0.0349), CONFIRMED. Shuffled-response falsifier +0.0030 (CI -0.019..0.025), null. Per-generation steps are gradual.",
+ "chain_final_held": 0.625645,
+ "fixed_held": 0.521178,
+ "oracle": 0.789442,
+ "oracle_gap": 0.163797,
+ "gen_curves": {
+  "G1": {
+   "held": 0.489685,
+   "dev": 0.506358
+  },
+  "G2": {
+   "held": 0.537222,
+   "dev": 0.556042
+  },
+  "G3": {
+   "held": 0.558923,
+   "dev": 0.584744
+  },
+  "G4": {
+   "held": 0.585602,
+   "dev": 0.60746
+  },
+  "G5": {
+   "held": 0.601386,
+   "dev": 0.62617
+  },
+  "G6": {
+   "held": 0.625645,
+   "dev": 0.643612
+  }
+ },
+ "descendant": {
+  "G1_vs_G0": {
+   "n": 800,
+   "mean_diff": 0.0586676525,
+   "sd_diff": 0.2440820178995303,
+   "se": 0.008629602501122708,
+   "t": 6.798418871827221,
+   "df": 799,
+   "p": 2.0702328740185294e-11,
+   "ci95": [
+    0.04172828247610867,
+    0.07560702252389133
+   ],
+   "mde80": 0.024206110865311724,
+   "n_required_sesoi": 188,
+   "gen": 1,
+   "sesoi": 0.05,
+   "status": "CONFIRMED"
+  },
+  "G2_vs_G1": {
+   "n": 800,
+   "mean_diff": 0.04753691,
+   "sd_diff": 0.20798697091952598,
+   "se": 0.007353449876782304,
+   "t": 6.4645725199123865,
+   "df": 799,
+   "p": 1.7666335061505833e-10,
+   "ci95": [
+    0.03310254776851275,
+    0.061971272231487254
+   ],
+   "mde80": 0.02062649153732721,
+   "n_required_sesoi": 136,
+   "gen": 2,
+   "sesoi": 0.05,
+   "status": "INCONCLUSIVE"
+  },
+  "G3_vs_G2": {
+   "n": 800,
+   "mean_diff": 0.021701585,
+   "sd_diff": 0.18975998409588457,
+   "se": 0.00670902857760257,
+   "t": 3.2346836429417816,
+   "df": 799,
+   "p": 0.0012678439431104138,
+   "ci95": [
+    0.00853218147740601,
+    0.03487098852259399
+   ],
+   "mde80": 0.018818884129004124,
+   "n_required_sesoi": 114,
+   "gen": 3,
+   "sesoi": 0.05,
+   "status": "INCONCLUSIVE"
+  },
+  "G4_vs_G3": {
+   "n": 800,
+   "mean_diff": 0.026679015,
+   "sd_diff": 0.17217953216529716,
+   "se": 0.006087465738780445,
+   "t": 4.382614398967417,
+   "df": 799,
+   "p": 1.3291328050391016e-05,
+   "ci95": [
+    0.014729700458160166,
+    0.03862832954183983
+   ],
+   "mde80": 0.017075394902897962,
+   "n_required_sesoi": 94,
+   "gen": 4,
+   "sesoi": 0.05,
+   "status": "INCONCLUSIVE"
+  },
+  "G5_vs_G4": {
+   "n": 800,
+   "mean_diff": 0.01578372375,
+   "sd_diff": 0.16980850181881318,
+   "se": 0.00600363715696055,
+   "t": 2.6290269277350524,
+   "df": 799,
+   "p": 0.008727505552165837,
+   "ci95": [
+    0.003998959471725667,
+    0.02756848802827433
+   ],
+   "mde80": 0.016840254994084057,
+   "n_required_sesoi": 91,
+   "gen": 5,
+   "sesoi": 0.05,
+   "status": "INCONCLUSIVE"
+  },
+  "G6_vs_G5": {
+   "n": 800,
+   "mean_diff": 0.024259416250000002,
+   "sd_diff": 0.15136660470653182,
+   "se": 0.005351617631658611,
+   "t": 4.533099694284652,
+   "df": 799,
+   "p": 6.701771117167965e-06,
+   "ci95": [
+    0.013754525523312152,
+    0.03476430697668785
+   ],
+   "mde80": 0.015011334494703777,
+   "n_required_sesoi": 72,
+   "gen": 6,
+   "sesoi": 0.05,
+   "status": "INCONCLUSIVE"
+  }
+ },
+ "chain_vs_fixed": {
+  "n": 800,
+  "mean_diff": 0.1044676675,
+  "sd_diff": 0.35210629358185913,
+  "se": 0.012448837394509697,
+  "t": 8.391760948381679,
+  "df": 799,
+  "p": 2.220446049250313e-16,
+  "ci95": [
+   0.08003137823112345,
+   0.12890395676887656
+  ],
+  "mde80": 0.03491909831032613,
+  "n_required_sesoi": 390,
+  "contrast": "CHAIN vs FIXED, all salts",
+  "sesoi": 0.05,
+  "status": "CONFIRMED"
+ },
+ "shuffled_falsifier": {
+  "n": 800,
+  "mean_diff": 0.0029546837499999997,
+  "sd_diff": 0.31736027473960055,
+  "se": 0.011220380117379867,
+  "t": 0.263331876379422,
+  "df": 799,
+  "p": 0.7923626855661539,
+  "ci95": [
+   -0.019070220710232476,
+   0.024979588210232474
+  ],
+  "mde80": 0.03147326485048427,
+  "n_required_sesoi": 317,
+  "contrast": "shuffled-response falsifier: CHAIN vs FIXED",
+  "sesoi": 0.05,
+  "status": "INCONCLUSIVE"
+ },
+ "cumulative_gain_G6_minus_G1": 0.13596,
+ "gates": [
+  {
+   "gate": "G0_OPEN_ENDED_PROGRAM_SPACE",
+   "status": "PASS",
+   "evidence": "decision trees over four probe responses; leaves are operators; programs can express compositions the declared operators cannot"
+  },
+  {
+   "gate": "G1_EQUAL_SYNTHESIS_BUDGET",
+   "status": "PASS",
+   "evidence": {
+    "programs_per_arm": 192,
+    "depth": 4,
+    "heldout_never_used_for_selection": true
+   }
+  },
+  {
+   "gate": "G2_HELDOUT_SEPARATION",
+   "status": "PASS",
+   "evidence": "dev missions for selection; disjoint held missions for scoring"
+  },
+  {
+   "gate": "G3_INHERITANCE",
+   "status": "PASS",
+   "evidence": "each generation mutates the inherited best program"
+  },
+  {
+   "gate": "G4_DESCENDANT_IMPROVEMENT",
+   "status": "PARTIAL",
+   "evidence": {
+    "confirmed_steps": [
+     "G1_vs_G0"
+    ],
+    "per_step": {
+     "G1_vs_G0": 0.0586676525,
+     "G2_vs_G1": 0.04753691,
+     "G3_vs_G2": 0.021701585,
+     "G4_vs_G3": 0.026679015,
+     "G5_vs_G4": 0.01578372375,
+     "G6_vs_G5": 0.024259416250000002
+    },
+    "cumulative_G6_minus_G1": 0.13596
+   },
+   "threshold": "every step at SESOI 0.05 (only G1 reached it; the rest are gradual)"
+  },
+  {
+   "gate": "G5_CHAIN_VS_BEST_FIXED_PROGRAM",
+   "status": "PASS",
+   "evidence": {
+    "chain": 0.625645,
+    "fixed": 0.521178,
+    "mean_diff": 0.1044676675,
+    "ci95": [
+     0.08003137823112345,
+     0.12890395676887656
+    ],
+    "mde80": 0.03491909831032613
+   },
+   "threshold": "CHAIN beats the best fixed program at equal synthesis budget"
+  },
+  {
+   "gate": "G6_RESPONSE_FALSIFIER",
+   "status": "PASS",
+   "evidence": {
+    "shuffled_chain_minus_fixed": 0.0029546837499999997,
+    "ci95": [
+     -0.019070220710232476,
+     0.024979588210232474
+    ]
+   },
+   "reading": "with shuffled probe responses the advantage disappears"
+  },
+  {
+   "gate": "G7_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ],
+ "not_claimed": [
+  "AGI",
+  "established RSI",
+  "Level E",
+  "external reproduction",
+  "every-generation decision-grade gain"
+ ],
+ "external_reproduction": "NONE",
+ "model_calls": 0
+}

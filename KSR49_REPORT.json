@@ -1,0 +1,437 @@
+{
+ "schema": "cain42.ksr49.mission_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-05T03:53:58Z",
+ "question": "Can a system GENERATE higher-order operator expressions whose reach grows across generations, beating the best fixed-depth operator at equal synthesis depth, and does the advantage depend on generative structure?",
+ "headline": "GENERATIVE LINEAGE: CHAIN 1.000 EVERY GENERATION vs RESET 0.125 AND FIXED_DEPTH_2 0.125 AT g6, AT ~26x LOWER COST; RANDOM TARGETS: NO ADVANTAGE",
+ "verdict": "GENERATIVE_OPERATOR_SYNTHESIS_CONFIRMED_PRIMITIVES_DECLARED",
+ "design": {
+  "generations": 6,
+  "budget": 400,
+  "capacity": 24,
+  "primitives": [
+   "max",
+   "min",
+   "xor",
+   "add",
+   "sub"
+  ],
+  "salts": [
+   "k49-a",
+   "k49-b",
+   "k49-c",
+   "k49-d",
+   "k49-e",
+   "k49-f",
+   "k49-g",
+   "k49-h"
+  ],
+  "declared": "the five pointwise primitives; everything else is generated"
+ },
+ "modes": {
+  "recursive": {
+   "summary": {
+    "CHAIN": {
+     "curve": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "mean_score": 1,
+     "mean_cost": 7.833333,
+     "reach": 6
+    },
+    "RESET": {
+     "curve": [
+      1,
+      1,
+      0.75,
+      0.375,
+      0.25,
+      0.125
+     ],
+     "mean_score": 0.583333,
+     "mean_cost": 203.4375,
+     "reach": 6
+    },
+    "FIXED_DEPTH_2": {
+     "curve": [
+      1,
+      1,
+      0.125,
+      0.375,
+      0.125,
+      0.125
+     ],
+     "mean_score": 0.458333,
+     "mean_cost": 69.541667,
+     "reach": 6
+    },
+    "BEST_FIXED_OPERATOR": {
+     "curve": [
+      0.875,
+      0.125,
+      0,
+      0.125,
+      0,
+      0
+     ],
+     "mean_score": 0.1875,
+     "mean_cost": 0,
+     "reach": 4
+    },
+    "ORACLE": {
+     "curve": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "mean_score": 1,
+     "mean_cost": 0,
+     "reach": 6
+    }
+   }
+  },
+  "random": {
+   "summary": {
+    "CHAIN": {
+     "curve": [
+      1,
+      0.875,
+      0.875,
+      0.375,
+      0.875,
+      0.5
+     ],
+     "mean_score": 0.75,
+     "mean_cost": 89.854167,
+     "reach": 6
+    },
+    "RESET": {
+     "curve": [
+      1,
+      0.875,
+      1,
+      0.375,
+      0.875,
+      0.5
+     ],
+     "mean_score": 0.770833,
+     "mean_cost": 74.770833,
+     "reach": 6
+    },
+    "FIXED_DEPTH_2": {
+     "curve": [
+      1,
+      1,
+      0.75,
+      0.375,
+      0.875,
+      0.5
+     ],
+     "mean_score": 0.75,
+     "mean_cost": 83.958333,
+     "reach": 6
+    },
+    "BEST_FIXED_OPERATOR": {
+     "curve": [
+      0.625,
+      0.875,
+      0.625,
+      0.25,
+      0.75,
+      0.25
+     ],
+     "mean_score": 0.5625,
+     "mean_cost": 0,
+     "reach": 6
+    },
+    "ORACLE": {
+     "curve": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "mean_score": 1,
+     "mean_cost": 0,
+     "reach": 6
+    }
+   }
+  }
+ },
+ "contrasts": {
+  "recursive_CHAIN_vs_RESET_final": {
+   "n": 8,
+   "mean": 0.875,
+   "sd": 0.353553,
+   "se": 0.125,
+   "ci95": [
+    0.579422,
+    1.170578
+   ],
+   "p_two_sided": 0.00021155,
+   "deterministic": false
+  },
+  "recursive_CHAIN_vs_FIXED_DEPTH_2_final": {
+   "n": 8,
+   "mean": 0.875,
+   "sd": 0.353553,
+   "se": 0.125,
+   "ci95": [
+    0.579422,
+    1.170578
+   ],
+   "p_two_sided": 0.00021155,
+   "deterministic": false
+  },
+  "recursive_CHAIN_vs_BEST_FIXED_OPERATOR_final": {
+   "n": 8,
+   "mean": 1,
+   "sd": 0.0,
+   "se": 0.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "p_two_sided": 0.0,
+   "deterministic": true
+  },
+  "recursive_CHAIN_vs_RESET_cost": {
+   "n": 8,
+   "mean": -195.604167,
+   "sd": 83.877411,
+   "se": 29.655143,
+   "ci95": [
+    -265.727437,
+    -125.480896
+   ],
+   "p_two_sided": 0.00030545,
+   "deterministic": false
+  },
+  "random_CHAIN_vs_RESET_final": {
+   "n": 8,
+   "mean": 0,
+   "sd": 0.0,
+   "se": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_two_sided": 1.0,
+   "deterministic": true
+  },
+  "random_CHAIN_vs_FIXED_DEPTH_2_final": {
+   "n": 8,
+   "mean": 0,
+   "sd": 0.0,
+   "se": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_two_sided": 1.0,
+   "deterministic": true
+  },
+  "random_CHAIN_vs_BEST_FIXED_OPERATOR_final": {
+   "n": 8,
+   "mean": 0.25,
+   "sd": 0.46291,
+   "se": 0.163663,
+   "ci95": [
+    -0.137002,
+    0.637002
+   ],
+   "p_two_sided": 0.17047066,
+   "deterministic": false
+  },
+  "random_CHAIN_vs_RESET_cost": {
+   "n": 8,
+   "mean": 15.083333,
+   "sd": 25.497899,
+   "se": 9.014869,
+   "ci95": [
+    -6.233444,
+    36.40011
+   ],
+   "p_two_sided": 0.13821169,
+   "deterministic": false
+  }
+ },
+ "gates": [
+  {
+   "gate": "G0_PRIMITIVES_DECLARED",
+   "status": "PASS",
+   "evidence": {
+    "primitives": [
+     "max",
+     "min",
+     "xor",
+     "add",
+     "sub"
+    ],
+    "expressions_generated_by_system": true
+   }
+  },
+  {
+   "gate": "G1_GENERATIVE_LINEAGE",
+   "status": "PASS",
+   "evidence": "T_k = p_k(T_{k-1}, r_k); the target universe extends itself"
+  },
+  {
+   "gate": "G2_MATCHED_BUDGET",
+   "status": "PASS",
+   "evidence": {
+    "per_generation_budget": 400,
+    "all_arms_same_budget": true
+   }
+  },
+  {
+   "gate": "G3_COMPOUNDING_REACH",
+   "status": "PASS",
+   "evidence": {
+    "CHAIN_curve": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "RESET_curve": [
+     1,
+     1,
+     0.75,
+     0.375,
+     0.25,
+     0.125
+    ],
+    "FIXED_DEPTH_2_curve": [
+     1,
+     1,
+     0.125,
+     0.375,
+     0.125,
+     0.125
+    ],
+    "BEST_FIXED_curve": [
+     0.875,
+     0.125,
+     0,
+     0.125,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "gate": "G4_BEATS_FIXED_DEPTH_SYNTHESIZER",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 0.875,
+    "sd": 0.353553,
+    "se": 0.125,
+    "ci95": [
+     0.579422,
+     1.170578
+    ],
+    "p_two_sided": 0.00021155,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G5_BEATS_BEST_FIXED_OPERATOR",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 1,
+    "sd": 0.0,
+    "se": 0.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p_two_sided": 0.0,
+    "deterministic": true
+   }
+  },
+  {
+   "gate": "G6_RANDOM_TARGET_CONTROL",
+   "status": "PASS",
+   "evidence": {
+    "random_CHAIN_curve": [
+     1,
+     0.875,
+     0.875,
+     0.375,
+     0.875,
+     0.5
+    ],
+    "random_RESET_curve": [
+     1,
+     0.875,
+     1,
+     0.375,
+     0.875,
+     0.5
+    ],
+    "reading": "without shared substructure the advantage disappears"
+   }
+  },
+  {
+   "gate": "G7_SAMPLE_EFFICIENCY",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": -195.604167,
+    "sd": 83.877411,
+    "se": 29.655143,
+    "ci95": [
+     -265.727437,
+     -125.480896
+    ],
+    "p_two_sided": 0.00030545,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G8_OPEN_ENDED_OPERATOR_INVENTION",
+   "status": "PARTIAL",
+   "evidence": "operator expressions are unbounded in depth; the five primitives remain declared"
+  },
+  {
+   "gate": "G9_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ],
+ "what_this_is": [
+  "higher-order operator expressions generated by the system, unbounded depth",
+  "a controlled comparison against the best fixed-depth synthesizer and best fixed operator",
+  "a random-target control that removes the advantage, isolating the mechanism"
+ ],
+ "what_this_is_not": [
+  "invention of a new primitive outside the declared five",
+  "external reproduction",
+  "AGI, established RSI, Level E"
+ ],
+ "external_reproduction": "NONE",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "caveats": [
+  "five primitives are declared; the system generates expressions, not new primitives",
+  "the generative lineage is a designed dependency; the random control shows it is necessary",
+  "bounded at six generations and a constructed domain; 0 external reproductions"
+ ]
+}

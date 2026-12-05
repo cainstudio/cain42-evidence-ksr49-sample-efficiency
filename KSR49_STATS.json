@@ -1,0 +1,98 @@
+{
+ "recursive_CHAIN_vs_RESET_final": {
+  "n": 8,
+  "mean": 0.875,
+  "sd": 0.353553,
+  "se": 0.125,
+  "ci95": [
+   0.579422,
+   1.170578
+  ],
+  "p_two_sided": 0.00021155,
+  "deterministic": false
+ },
+ "recursive_CHAIN_vs_FIXED_DEPTH_2_final": {
+  "n": 8,
+  "mean": 0.875,
+  "sd": 0.353553,
+  "se": 0.125,
+  "ci95": [
+   0.579422,
+   1.170578
+  ],
+  "p_two_sided": 0.00021155,
+  "deterministic": false
+ },
+ "recursive_CHAIN_vs_BEST_FIXED_OPERATOR_final": {
+  "n": 8,
+  "mean": 1,
+  "sd": 0.0,
+  "se": 0.0,
+  "ci95": [
+   1.0,
+   1.0
+  ],
+  "p_two_sided": 0.0,
+  "deterministic": true
+ },
+ "recursive_CHAIN_vs_RESET_cost": {
+  "n": 8,
+  "mean": -195.604167,
+  "sd": 83.877411,
+  "se": 29.655143,
+  "ci95": [
+   -265.727437,
+   -125.480896
+  ],
+  "p_two_sided": 0.00030545,
+  "deterministic": false
+ },
+ "random_CHAIN_vs_RESET_final": {
+  "n": 8,
+  "mean": 0,
+  "sd": 0.0,
+  "se": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "p_two_sided": 1.0,
+  "deterministic": true
+ },
+ "random_CHAIN_vs_FIXED_DEPTH_2_final": {
+  "n": 8,
+  "mean": 0,
+  "sd": 0.0,
+  "se": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "p_two_sided": 1.0,
+  "deterministic": true
+ },
+ "random_CHAIN_vs_BEST_FIXED_OPERATOR_final": {
+  "n": 8,
+  "mean": 0.25,
+  "sd": 0.46291,
+  "se": 0.163663,
+  "ci95": [
+   -0.137002,
+   0.637002
+  ],
+  "p_two_sided": 0.17047066,
+  "deterministic": false
+ },
+ "random_CHAIN_vs_RESET_cost": {
+  "n": 8,
+  "mean": 15.083333,
+  "sd": 25.497899,
+  "se": 9.014869,
+  "ci95": [
+   -6.233444,
+   36.40011
+  ],
+  "p_two_sided": 0.13821169,
+  "deterministic": false
+ }
+}

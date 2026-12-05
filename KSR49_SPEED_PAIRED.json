@@ -1,0 +1,24 @@
+{
+ "n": 8,
+ "last_block_speed": {
+  "chain": 8.88,
+  "reset": 12.25,
+  "diff": -3.38,
+  "ci95": [
+   -6.834652158312888,
+   0.08465215831288875
+  ],
+  "p": 0.05444561509798018
+ },
+ "second_half_speed": {
+  "chain": 16.24,
+  "reset": 13.44,
+  "diff": 2.8,
+  "ci95": [
+   -8.857868215459376,
+   14.462034882126044
+  ],
+  "p": 0.587616276970762
+ },
+ "reading": "negative diff = chain identifies the mechanism in fewer missions at matched compute"
+}

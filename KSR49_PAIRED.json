@@ -1,0 +1,24 @@
+{
+ "n": 8,
+ "second_half": {
+  "chain": 7.219,
+  "reset": 11.989,
+  "diff": -4.77,
+  "ci95": [
+   -8.609442016935581,
+   -0.9313288163977509
+  ],
+  "p": 0.021766856872322382
+ },
+ "improvement_first_to_second": {
+  "chain": 1.414,
+  "reset": 0.245,
+  "diff": 1.169,
+  "ci95": [
+   -1.7404374351942464,
+   4.078583268527581
+  ],
+  "p": 0.3736880153943798
+ },
+ "reading": "positive improvement = regret falls from first to second half; diff = CHAIN - RESET"
+}

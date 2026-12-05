@@ -1,0 +1,154 @@
+{
+ "schema": "cain42.ksr49.gates.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "gates": [
+  {
+   "gate": "G0_PRIMITIVES_DECLARED",
+   "status": "PASS",
+   "evidence": {
+    "primitives": [
+     "max",
+     "min",
+     "xor",
+     "add",
+     "sub"
+    ],
+    "expressions_generated_by_system": true
+   }
+  },
+  {
+   "gate": "G1_GENERATIVE_LINEAGE",
+   "status": "PASS",
+   "evidence": "T_k = p_k(T_{k-1}, r_k); the target universe extends itself"
+  },
+  {
+   "gate": "G2_MATCHED_BUDGET",
+   "status": "PASS",
+   "evidence": {
+    "per_generation_budget": 400,
+    "all_arms_same_budget": true
+   }
+  },
+  {
+   "gate": "G3_COMPOUNDING_REACH",
+   "status": "PASS",
+   "evidence": {
+    "CHAIN_curve": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "RESET_curve": [
+     1,
+     1,
+     0.75,
+     0.375,
+     0.25,
+     0.125
+    ],
+    "FIXED_DEPTH_2_curve": [
+     1,
+     1,
+     0.125,
+     0.375,
+     0.125,
+     0.125
+    ],
+    "BEST_FIXED_curve": [
+     0.875,
+     0.125,
+     0,
+     0.125,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "gate": "G4_BEATS_FIXED_DEPTH_SYNTHESIZER",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 0.875,
+    "sd": 0.353553,
+    "se": 0.125,
+    "ci95": [
+     0.579422,
+     1.170578
+    ],
+    "p_two_sided": 0.00021155,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G5_BEATS_BEST_FIXED_OPERATOR",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": 1,
+    "sd": 0.0,
+    "se": 0.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p_two_sided": 0.0,
+    "deterministic": true
+   }
+  },
+  {
+   "gate": "G6_RANDOM_TARGET_CONTROL",
+   "status": "PASS",
+   "evidence": {
+    "random_CHAIN_curve": [
+     1,
+     0.875,
+     0.875,
+     0.375,
+     0.875,
+     0.5
+    ],
+    "random_RESET_curve": [
+     1,
+     0.875,
+     1,
+     0.375,
+     0.875,
+     0.5
+    ],
+    "reading": "without shared substructure the advantage disappears"
+   }
+  },
+  {
+   "gate": "G7_SAMPLE_EFFICIENCY",
+   "status": "PASS",
+   "evidence": {
+    "n": 8,
+    "mean": -195.604167,
+    "sd": 83.877411,
+    "se": 29.655143,
+    "ci95": [
+     -265.727437,
+     -125.480896
+    ],
+    "p_two_sided": 0.00030545,
+    "deterministic": false
+   }
+  },
+  {
+   "gate": "G8_OPEN_ENDED_OPERATOR_INVENTION",
+   "status": "PARTIAL",
+   "evidence": "operator expressions are unbounded in depth; the five primitives remain declared"
+  },
+  {
+   "gate": "G9_INDEPENDENT_REPRODUCTION",
+   "status": "BLOCKED",
+   "evidence": {
+    "external_reproductions": 0
+   }
+  }
+ ]
+}
